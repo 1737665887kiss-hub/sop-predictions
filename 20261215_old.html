@@ -693,15 +693,15 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   <!--FIRSTPASS-START-->
 <div class="card" style="border-left:4px solid var(--blue)">
   <div class="card-title">🧠 外脑初判（第一遍 · 仅对照，不改判向）</div>
-  <div style="font-size:11.5px;color:var(--t3);line-height:1.6">已接入 <b>1/1</b> 场｜一致 <b>0</b> ｜ 背离 <b>1</b>｜槽位 noon｜伤停：无伤资源（汇总未发布）</div>
-  <div style="display:grid;gap:3px;margin-top:5px;font-size:11.5px"><div>001 阿德莱德联 vs 布里斯班狮吼 · <b>主胜</b> 55% · <span style="color:var(--gold)">背离</span></div></div>
+  <div style="font-size:11.5px;color:var(--t3);line-height:1.6">已接入 <b>1/1</b> 场｜一致 <b>1</b> ｜ 背离 <b>0</b>｜槽位 noon(回落)｜伤停：无伤资源（汇总未发布）</div>
+  <div style="display:grid;gap:3px;margin-top:5px;font-size:11.5px"><div>001 阿德莱德联 vs 布里斯班狮吼 · <b>主胜</b> 55% · <span style="color:var(--win)">一致</span></div></div>
 </div>
 <!--FIRSTPASS-END-->
 <!--OVERLAY-START-->
 <div class="card" style="border-left:4px solid var(--gold)">
   <div class="card-title">🧭 市场打底 + A/B 主推（已接入判向）</div>
   <div style="font-size:11.5px;color:var(--t3);line-height:1.6">出手（A/B+基准）<b>1</b>/1 ｜ 精选（决策赔率≤2.5）<b>1</b>/1 ｜ 主推（A/B 深盘&lt;1.5）<b>0</b> 场 ｜ 其余按<b>市场方向</b>（基准）｜ 平/长赔/D 组标观察；近11天（11-03~11-13）：全量 57.9%（126）｜出手 66.1%（56）｜A/B 83.3%（12）。</div>
-  <div style="display:grid;gap:3px;margin-top:5px;font-size:11.5px"><div>001 · 模型 客胜 / 市场 主胜 → <b>基准:主胜</b>（D组；赔率>2.5；置信<55）</div></div>
+  <div style="display:grid;gap:3px;margin-top:5px;font-size:11.5px"><div>001 · 模型 主胜 / 市场 主胜 → <b>基准:主胜</b>（D组；置信<55）</div></div>
 </div>
 <!--OVERLAY-END-->
 <!--BETS-START-->
@@ -715,7 +715,7 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
     <div class="card-title">🕘 近期批次（保留可查 · 手机直接点开）</div>
     <div style="display:grid;gap:8px">
       <div style="border:1px solid var(--line);border-radius:12px;padding:9px 11px;background:var(--card-2)">
-        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><b>12/15 批（本批）</b><span class="tag" style="color:var(--gold)">无标记</span><span class="tag">当日 1 场</span></div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><b>12/15 批（本批）</b><span class="tag" style="color:var(--gold)">无标记</span><span class="tag">当日 1 场</span><span class="tag" style="color:var(--gold)">待赛 1</span></div>
         <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:7px"><span style="font-size:11.5px;color:var(--t3)">编号</span><span class="shortcode">001</span><span style="margin-left:auto;display:flex;gap:10px;font-size:12.5px"><span class="tag" style="color:var(--gold)">未确认发布（无链接）</span></span></div>
       </div>
       <div style="border:1px solid var(--line);border-radius:12px;padding:9px 11px;background:var(--card-2)">
@@ -738,7 +738,7 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   </div>
 
   <!--DATASRC-START-->
-<div class="card" style="border-left:4px solid var(--gold)"><div class="card-title">📋 本轮数据源与缺口（自动现算 · 缺失即标降级 · 不编造）</div><div style="font-size:12px;line-height:2"><div>✅ 主数据 predictions_20261215_1matches.csv（1 场：001-001）· 台账 betting_sim_ledger.csv（133 行，末行余额 8570.10 现算）</div><div>✅ 判据 judge_1215.csv（1 场：λ/去水概率/让球盘/澳门欧赔）</div><div>✅ 赔率轨迹 odds_1215.csv + trajectory_view_1215.csv（1 场采集，本批消费 001-001）</div><div>✅ 伤停 verify_injury_1215.csv：1/1 场即嗨**带位置**有数据</div><div>🚫 必发资金 / H2H 近5 来源 extra_1215.csv：必发列与 H2H 列本轮全空（文件备注：源超时未抓）→ 页面该两块标「未采集（降级）」，不编造</div><div>✅ 特征层 features_1215.csv / features_core_1215.csv：1/1 场有数据</div><div>✅ 多源权威 authority_20261215.csv / authority_verify_20261215.csv：1 条判定</div><div>🚫 understat_live_20261215.csv：不存在 → xG 无源，页面显示「—」（不用替代值）</div><div>✅ 外脑初判（两遍制）first_pass_20261215_noon.csv：<b>1/1</b> 场（一致 0 / 背离 1）｜只作对照，不改判向</div><div>⚠️ qxc_20261215.csv 不存在（本轮未采集，降级）→ 不计入任何结论</div><div>⚠️ 勘误（上游未改，本页未改冻结CSV）：上一批 `judge_1215.py` 曾硬编码读取更早一批的外脑初判文件 → predictions CSV「信号」列中部分场次的『外部AI(外脑初判)分歧』为跨批误标；本页 AI 徽章与二次修正备注按本批外脑初判文件现算，以本页为准</div></div></div>
+<div class="card" style="border-left:4px solid var(--gold)"><div class="card-title">📋 本轮数据源与缺口（自动现算 · 缺失即标降级 · 不编造）</div><div style="font-size:12px;line-height:2"><div>✅ 主数据 predictions_20261215_1matches.csv（1 场：001-001）· 台账 betting_sim_ledger.csv（133 行，末行余额 8570.10 现算）</div><div>✅ 判据 judge_1215.csv（1 场：λ/去水概率/让球盘/澳门欧赔）</div><div>✅ 赔率轨迹 odds_1215.csv + trajectory_view_1215.csv（1 场采集，本批消费 001-001）</div><div>✅ 伤停 verify_injury_1215.csv：1/1 场即嗨**带位置**有数据</div><div>✅ 必发资金 / H2H 近5 来源 extra_1215.csv：1/1 场有数据</div><div>✅ 特征层 features_1215.csv / features_core_1215.csv：1/1 场有数据</div><div>✅ 多源权威 authority_20261215.csv / authority_verify_20261215.csv：1 条判定</div><div>🚫 understat_live_20261215.csv：不存在 → xG 无源，页面显示「—」（不用替代值）</div><div>✅ 外脑初判（两遍制）first_pass_20261215_noon(回落).csv：<b>1/1</b> 场（一致 1 / 背离 0）｜只作对照，不改判向</div><div>⚠️ qxc_20261215.csv 不存在（本轮未采集，降级）→ 不计入任何结论</div><div>⚠️ 勘误（上游未改，本页未改冻结CSV）：上一批 `judge_1215.py` 曾硬编码读取更早一批的外脑初判文件 → predictions CSV「信号」列中部分场次的『外部AI(外脑初判)分歧』为跨批误标；本页 AI 徽章与二次修正备注按本批外脑初判文件现算，以本页为准</div></div></div>
 <!--DATASRC-END-->
 <details class="filterbar" id="filterBar"><summary style="cursor:pointer;font-weight:700;font-size:14px;padding:4px 2px;color:var(--t2)">⚙️ 筛选 / 排序（点击展开） · <span id="filterState" class="num" style="color:var(--t3)">已生效：全部 · 不限可投</span></summary><div style="margin-top:6px">
     <div class="seg" id="groupSeg">
@@ -929,9 +929,9 @@ var MATCHES=[
    {
     "k": "③",
     "n": "R 规律",
-    "s": "warn",
-    "t": "R 规律未命中",
-    "v": "未命中R规律(+0)"
+    "s": "off",
+    "t": "R 规律无信号",
+    "v": "R4盘口不动跟盘口(+0)"
    },
    {
     "k": "④",
@@ -993,7 +993,11 @@ var MATCHES=[
   ],
   "model": 44,
   "delta": "接近市场 -2pt",
-  "bf": null,
+  "bf": [
+   50,
+   32,
+   18
+  ],
   "h2h": [],
   "guard": "五维诱盘2维→防冷",
   "bet": "不投",
@@ -1025,7 +1029,7 @@ var MATCHES=[
    "④DC背离:289家看衰主胜强共识→跟欧洲改判客胜(原主胜)",
    "①客降水支持客胜加权+4",
    "①临场(T6-T7)主升客降支持客胜+3",
-   "④竞彩与澳门一致(-3.6pt)加权+2｜③未命中R规律(+0)｜⑤五维01100(诱盘2维-5)｜⚠️降级版：主队伤停、客队伤停 仅即嗨单源→最高C组(第十六章)｜EV源=市场锚+SOP(p=0.470)｜竞彩赔率=2.09(竞彩真价)｜澳门EV=-1.8%"
+   "④竞彩与澳门一致(-3.6pt)加权+2｜③R4盘口不动跟盘口(+0)｜⑤五维01100(诱盘2维-5)｜⚠️降级版：主队伤停、客队伤停 仅即嗨单源→最高C组(第十六章)｜EV源=市场锚+SOP(p=0.470)｜竞彩赔率=2.09(竞彩真价)｜澳门EV=-1.8%"
   ],
   "core": {
    "xh": "—",
@@ -1035,7 +1039,7 @@ var MATCHES=[
    "lam": "1.41/1.32",
    "rh": "—",
    "ra": "—",
-   "bf": "—"
+   "bf": "50/32/18"
   },
   "injpos": "主缺中前卫1、中锋1、右后卫1；客缺中锋1、中卫1",
   "injdeg": "",
@@ -1058,7 +1062,7 @@ var MATCHES=[
    "rho": "0.02",
    "rhoSrc": "澳超拟合(n=830)",
    "rot": "",
-   "sig2": "防漏 主×1.14/客×1.00; 缺阵影响值 主0.248/客0.206(攻防加权0.7/0.3)",
+   "sig2": "防漏 主×1.14/客×1.00; 缺阵影响值 主0.248/客0.206(攻防加权0.7/0.3); 必发资金主50%",
    "hbonus": "0",
    "form": ""
   },
@@ -1066,7 +1070,7 @@ var MATCHES=[
    {
     "n": "即嗨API",
     "u": "https://api-node.jihai8.com/api/zq/information?matchId=3041378",
-    "t": "12-15 12:22",
+    "t": "12-15 18:22",
     "c": "中",
     "f": "主队伤停",
     "p": "2"
@@ -1074,7 +1078,7 @@ var MATCHES=[
    {
     "n": "即嗨API",
     "u": "https://api-node.jihai8.com/api/zq/information?matchId=3041378",
-    "t": "12-15 12:22",
+    "t": "12-15 18:22",
     "c": "中",
     "f": "客队伤停",
     "p": "2"
@@ -1082,23 +1086,23 @@ var MATCHES=[
    {
     "n": "即嗨API",
     "u": "https://api-node.jihai8.com/api/zq/lineup?matchId=3041378",
-    "t": "12-15 12:22",
-    "c": "低",
+    "t": "12-15 18:22",
+    "c": "中",
     "f": "主队首发",
     "p": "2"
    },
    {
     "n": "即嗨API",
     "u": "https://api-node.jihai8.com/api/zq/lineup?matchId=3041378",
-    "t": "12-15 12:22",
-    "c": "低",
+    "t": "12-15 18:22",
+    "c": "中",
     "f": "客队首发",
     "p": "2"
    },
    {
     "n": "Understat",
     "u": "https://understat.com/",
-    "t": "12-15 12:22",
+    "t": "12-15 18:22",
     "c": "低",
     "f": "主队场均xG",
     "p": "2"
@@ -1106,7 +1110,7 @@ var MATCHES=[
    {
     "n": "Understat",
     "u": "https://understat.com/",
-    "t": "12-15 12:22",
+    "t": "12-15 18:22",
     "c": "低",
     "f": "客队场均xG",
     "p": "2"
@@ -1114,7 +1118,7 @@ var MATCHES=[
    {
     "n": "Transfermarkt",
     "u": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=阿德莱德联",
-    "t": "12-15 12:22",
+    "t": "12-15 18:22",
     "c": "低",
     "f": "主队总身价",
     "p": "2"
@@ -1122,7 +1126,7 @@ var MATCHES=[
    {
     "n": "Transfermarkt",
     "u": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=布里斯班狮吼",
-    "t": "12-15 12:22",
+    "t": "12-15 18:22",
     "c": "低",
     "f": "客队总身价",
     "p": "2"
@@ -1304,7 +1308,7 @@ function copyTextRaw(t){if(navigator.clipboard){navigator.clipboard.writeText(t)
 function fb(t){var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');showToast('已复制')}catch(e){showToast('复制失败，请手动选择')}ta.remove()}
 function switchTab(v){document.querySelectorAll('.tab').forEach(function(t){t.classList.toggle('on',t.dataset.view===v)});document.querySelectorAll('.view').forEach(function(s){s.classList.toggle('on',s.id==='view-'+v)});window.scrollTo({top:0,behavior:'smooth'})}
 
-var UPDATED_AT=new Date('2026-12-15T12:25:11+08:00');
+var UPDATED_AT=new Date('2026-12-15T18:24:15+08:00');
 function relTime(t){var s=(Date.now()-t.getTime())/1000;if(s<60)return '刚刚更新';var m=Math.floor(s/60);if(m<60)return '更新于 '+m+' 分钟前';var h=Math.floor(m/60);if(h<24)return '更新于 '+h+' 小时前';return '更新于 '+Math.floor(h/24)+' 天前'}
 function tickUpdated(){var el=document.getElementById('updatedAt');if(el)el.textContent=relTime(UPDATED_AT)+' · 12/15 批次'}
 
