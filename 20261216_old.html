@@ -10,7 +10,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="竞彩预测">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%230bb39a'/%3E%3Ctext x='50' y='72' font-size='62' text-anchor='middle'%3E%E2%9A%BD%3C/text%3E%3C/svg%3E">
-<title>竞彩预测 · 12/16 全6场 · 阿豪二次修正 v9.142</title>
+<title>竞彩预测 · 12/16 全4场 · 阿豪二次修正 v9.142</title>
 <style>
 /* ============ 设计变量：深色（默认） / 浅色（自动适配） ============ */
 :root{
@@ -381,7 +381,7 @@ body.ready .skeleton{display:none}
 /* 1216 UI 轮：渲染函数重绘后自动刷新无障碍属性（Top-10 第 8 条）+ 筛选态回显（第 3 条）
    + 筛选按钮命中数后缀（第 10 条）。命中数表由 Python 在**生成期**算好写死在下面，
    本脚本只做"查表换文案"，不遍历 DOM 重新统计、不做任何口径计算。 */
-window.__FILTER_COUNTS = {"groups":{"全部":[6,0],"A":[0,0],"B":[0,0],"C":[1,0],"D":[5,0],"E":[0,0]}};
+window.__FILTER_COUNTS = {"groups":{"全部":[4,0],"A":[0,0],"B":[0,0],"C":[2,0],"D":[2,0],"E":[0,0]}};
 (function(){
   function refresh(){if(window.__uiThemeRefresh)window.__uiThemeRefresh(document);}
   function state(){
@@ -682,10 +682,10 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <div class="wrap">
   <div class="hero">
     <span class="tagline">⚽</span>
-    <h1>12/16 全 6 场 · 五项共振</h1>
+    <h1>12/16 全 4 场 · 五项共振</h1>
     <div class="sub">
       <span class="bal">💰 余额 <span class="num">8570.10</span> 元</span>
-      <span>伤停 6/6 场有数据（0 场未获取·降级）</span><span class="num">v9.142</span>
+      <span>伤停 4/4 场有数据（0 场未获取·降级）</span><span class="num">v9.142</span>
     </div>
     <div class="kpi-grid" id="kpiStrip"></div>
   </div>
@@ -693,22 +693,22 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   <!--FIRSTPASS-START-->
 <div class="card" style="border-left:4px solid var(--blue)">
   <div class="card-title">🧠 外脑初判（第一遍 · 仅对照，不改判向）</div>
-  <div style="font-size:11.5px;color:var(--t3);line-height:1.6">已接入 <b>5/6</b> 场｜一致 <b>2</b> ｜ 背离 <b>3</b>｜槽位 noon｜伤停：无伤资源（汇总未发布）</div>
-  <div style="display:grid;gap:3px;margin-top:5px;font-size:11.5px"><div>001 大阪钢巴 vs 柏太阳神 · <b>客胜</b> 43% · <span style="color:var(--gold)">背离</span></div><div>002 鹿岛鹿角 vs 町田泽维亚 · <b>主胜</b> 44% · <span style="color:var(--win)">一致</span></div><div>004 水晶宫 vs 桑德兰 · <b>主胜</b> 42% · <span style="color:var(--gold)">背离</span></div><div>005 利物浦 vs 伯恩茅斯 · <b>主胜</b> 53% · <span style="color:var(--gold)">背离</span></div><div>006 那不勒斯 vs 佛罗伦萨 · <b>主胜</b> 55% · <span style="color:var(--win)">一致</span></div><div>007 PSV埃因霍温 vs 维迪斯 · <b>未发</b> · <span style="color:var(--t3)">单遍</span></div></div>
+  <div style="font-size:11.5px;color:var(--t3);line-height:1.6">已接入 <b>3/4</b> 场｜一致 <b>1</b> ｜ 背离 <b>2</b>｜槽位 late｜伤停：单源，另一源未发布</div>
+  <div style="display:grid;gap:3px;margin-top:5px;font-size:11.5px"><div>004 水晶宫 vs 桑德兰 · <b>主胜</b> 41% · <span style="color:var(--gold)">背离</span></div><div>005 利物浦 vs 伯恩茅斯 · <b>主胜</b> 52% · <span style="color:var(--gold)">背离</span></div><div>006 那不勒斯 vs 佛罗伦萨 · <b>主胜</b> 56% · <span style="color:var(--win)">一致</span></div><div>007 PSV埃因霍温 vs 维迪斯 · <b>未发</b> · <span style="color:var(--t3)">单遍</span></div></div>
 </div>
 <!--FIRSTPASS-END-->
 <!--HANDICAP-START-->
 <div class="card" style="border-left:4px solid var(--blue)">
   <div class="card-title">🎯 让球胜平负（体彩让球 · 参考）</div>
-  <div style="font-size:11.5px;color:var(--t3);line-height:1.6">只列 EV&gt;0（5/6 场）｜模型(λ) vs 彩票让球市场；🟢＝模型 EV&gt;0（未经样本外验证，仅参考）｜让球方向以体彩「让球」为准</div>
-  <div style="display:grid;gap:3px;margin-top:5px;font-size:11.5px"><div>001 大阪钢巴 vs 柏太阳神 · 让+1 · 模型 <b>51.9%/23.8%/24.3%</b> · 市场 46.2%/25.1%/28.7% · EV最佳 让胜 +1.2%</div><div>002 鹿岛鹿角 vs 町田泽维亚 · 让-1 · 模型 <b>8.2%/15.5%/76.3%</b> · 市场 13.2%/21.7%/65.2% · EV最佳 让负 +7.6%</div><div>004 水晶宫 vs 桑德兰 · 让-1 · 模型 <b>26.8%/25.0%/48.2%</b> · 市场 21.2%/24.2%/54.5% · EV最佳 让胜 +5.5%</div><div>006 那不勒斯 vs 佛罗伦萨 · 让-1 · 模型 <b>25.9%/23.1%/51.0%</b> · 市场 30.5%/26.8%/42.6% · EV最佳 让负 +7.0%</div><div>007 PSV埃因霍温 vs 维迪斯 · 让-3 · 模型 <b>22.4%/16.0%/61.6%</b> · 市场 41.5%/18.1%/40.3% · EV最佳 让负 +36.1%</div></div>
+  <div style="font-size:11.5px;color:var(--t3);line-height:1.6">只列 EV&gt;0（3/4 场）｜模型(λ) vs 彩票让球市场；🟢＝模型 EV&gt;0（未经样本外验证，仅参考）｜让球方向以体彩「让球」为准</div>
+  <div style="display:grid;gap:3px;margin-top:5px;font-size:11.5px"><div>004 水晶宫 vs 桑德兰 · 让-1 · 模型 <b>26.8%/25.0%/48.2%</b> · 市场 18.6%/26.2%/55.2% · EV最佳 让胜 +18.1%</div><div>006 那不勒斯 vs 佛罗伦萨 · 让-1 · 模型 <b>25.9%/23.1%/51.0%</b> · 市场 30.6%/30.0%/39.4% · EV最佳 让负 +15.2%</div><div>007 PSV埃因霍温 vs 维迪斯 · 让-3 · 模型 <b>22.4%/16.0%/61.6%</b> · 市场 39.4%/18.6%/42.0% · EV最佳 让负 +31.2%</div></div>
 </div>
 <!--HANDICAP-END-->
 <!--OVERLAY-START-->
 <div class="card" style="border-left:4px solid var(--gold)">
   <div class="card-title">🧭 市场打底 + A/B 主推（已接入判向）</div>
-  <div style="font-size:11.5px;color:var(--t3);line-height:1.6">出手（A/B+基准）<b>6</b>/6 ｜ 精选（决策赔率≤2.5）<b>5</b>/6 ｜ 主推（A/B 深盘&lt;1.5）<b>0</b> 场 ｜ 其余按<b>市场方向</b>（基准）｜ 平/长赔/D 组标观察；近11天（11-03~11-13）：全量 57.9%（126）｜出手 66.1%（56）｜A/B 83.3%（12）。</div>
-  <div style="display:grid;gap:3px;margin-top:5px;font-size:11.5px"><div>001 · 模型 主胜 / 市场 客胜 → <b>基准:客胜</b>（D组；赔率>2.5；置信<55）</div><div>002 · 模型 主胜 / 市场 主胜 → <b>基准:主胜</b>（D组；赔率>2.5；置信<55）</div><div>004 · 模型 客胜 / 市场 主胜 → <b>基准:主胜</b>（D组；赔率>2.5；置信<55）</div><div>005 · 模型 平 / 市场 主胜 → <b>基准:主胜</b>（D组；平局；赔率>2.5；置信<55）</div><div>006 · 模型 主胜 / 市场 主胜 → <b>基准:主胜</b>（置信<55）</div><div>007 · 模型 平 / 市场 主胜 → <b>基准:主胜</b>（D组；平局；赔率>2.5；置信<55）</div></div>
+  <div style="font-size:11.5px;color:var(--t3);line-height:1.6">出手（A/B+基准）<b>4</b>/4 ｜ 精选（决策赔率≤2.5）<b>4</b>/4 ｜ 主推（A/B 深盘&lt;1.5）<b>1</b> 场 ｜ 其余按<b>市场方向</b>（基准）｜ 平/长赔/D 组标观察；近11天（11-03~11-13）：全量 57.9%（126）｜出手 66.1%（56）｜A/B 83.3%（12）。</div>
+  <div style="display:grid;gap:3px;margin-top:5px;font-size:11.5px"><div>004 · 模型 客胜 / 市场 主胜 → <b>基准:主胜</b>（D组；赔率>2.5；置信<55）</div><div>005 · 模型 平 / 市场 主胜 → <b>基准:主胜</b>（D组；平局；赔率>2.5；置信<55）</div><div>006 · 模型 主胜 / 市场 主胜 → <b>基准:主胜</b>（置信<55）</div><div>007 · 模型 主胜 / 市场 主胜 → <b>主推:主胜</b>（A/B+置信≥60+深盘<1.5）</div></div>
 </div>
 <!--OVERLAY-END-->
 <!--BETS-START-->
@@ -722,8 +722,9 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
     <div class="card-title">🕘 近期批次（保留可查 · 手机直接点开）</div>
     <div style="display:grid;gap:8px">
       <div style="border:1px solid var(--line);border-radius:12px;padding:9px 11px;background:var(--card-2)">
-        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><b>12/16 批（本批）</b><span class="tag" style="color:var(--gold)">无标记</span><span class="tag">当日 6 场</span></div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><b>12/16 批（本批）</b><span class="tag" style="color:var(--gold)">无标记</span><span class="tag">当日 6 场 · 末次 4 场</span><span class="tag" style="color:var(--gold)">待赛 6</span></div>
         <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:7px"><span style="font-size:11.5px;color:var(--t3)">编号</span><span class="shortcode">001</span> <span class="shortcode">002</span> <span class="shortcode">004</span> <span class="shortcode">005</span> <span class="shortcode">006</span> <span class="shortcode">007</span><span style="margin-left:auto;display:flex;gap:10px;font-size:12.5px"><span class="tag" style="color:var(--gold)">未确认发布（无链接）</span></span></div>
+        <div style="margin-top:6px;font-size:11.5px;color:var(--t3);line-height:1.65">⏱ <b>已停售 2 场</b>（不在末次版页面 · 预测与复盘仍在台账）：001 大阪钢巴vs柏太阳神（客胜 0-1/1-2/1-1）·002 鹿岛鹿角vs町田泽维亚（主胜 1-0/2-1/1-1）</div>
       </div>
       <div style="border:1px solid var(--line);border-radius:12px;padding:9px 11px;background:var(--card-2)">
         <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><b>12/15 批</b><span class="tag">终版</span><span class="tag">当日 1 场</span><span class="tag" style="color:var(--lose)">已回填 0/1 命中</span></div>
@@ -740,20 +741,20 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   <div class="card">
     <div class="card-title">📊 投注策略总览<span class="more" id="ovMore">A · B · C · D · E</span></div>
     <div class="stat-grid"><div class="stat"><div class="v num" id="ovTotal">0</div><div class="k">总场次</div></div><div class="stat"><div class="v num" id="ovA" style="color:var(--win)">0</div><div class="k">A 组</div></div><div class="stat"><div class="v num" id="ovB" style="color:var(--blue)">0</div><div class="k">B 组</div></div><div class="stat"><div class="v num" id="ovC" style="color:var(--lose)">0</div><div class="k">C 组</div></div><div class="stat"><div class="v num" id="ovD" style="color:var(--blue)">0</div><div class="k">D 组</div></div><div class="stat"><div class="v num" id="ovE" style="color:var(--blue)">0</div><div class="k">E 组</div></div><div class="stat"><div class="v num" id="ovRev" style="color:var(--lose)">0</div><div class="k">反转</div></div><div class="stat"><div class="v num" id="ovInj">0%</div><div class="k">伤停覆盖</div></div></div>
-    <div class="note warn">⚠️ 本批可投 0 场：6 场均不满足投注纪律（只投正EV**竞彩口径** + 置信≥55%才投单关 + D组不投 + 串关EV<5%（竞彩口径）不组 + B3档无SOP增量禁单关·门禁v10）。</div>
+    <div class="note warn">⚠️ 本批可投 0 场：4 场均不满足投注纪律（只投正EV**竞彩口径** + 置信≥55%才投单关 + D组不投 + 串关EV<5%（竞彩口径）不组 + B3档无SOP增量禁单关·门禁v10）。</div>
     <div class="note gray">🧭 纪律：单注 ≤3% · 只投正 EV · 日亏停手 · 串关优先于单关。</div>
   </div>
 
   <!--DATASRC-START-->
-<div class="card" style="border-left:4px solid var(--gold)"><div class="card-title">📋 本轮数据源与缺口（自动现算 · 缺失即标降级 · 不编造）</div><div style="font-size:12px;line-height:2"><div>✅ 主数据 predictions_20261216_6matches.csv（6 场：001-007）· 台账 betting_sim_ledger.csv（133 行，末行余额 8570.10 现算）</div><div>✅ 判据 judge_1216.csv（6 场：λ/去水概率/让球盘/澳门欧赔）</div><div>✅ 赔率轨迹 odds_1216.csv + trajectory_view_1216.csv（6 场采集，本批消费 001-007）</div><div>✅ 伤停 verify_injury_1216.csv：6/6 场即嗨**带位置**有数据</div><div>✅ 必发资金 / H2H 近5 来源 extra_1216.csv：6/6 场有数据</div><div>✅ 特征层 features_1216.csv / features_core_1216.csv：6/6 场有数据</div><div>✅ 多源权威 authority_20261216.csv / authority_verify_20261216.csv：6 条判定</div><div>🚫 understat_live_20261216.csv：不存在 → xG 无源，页面显示「—」（不用替代值）</div><div>✅ 外脑初判（两遍制）first_pass_20261216_noon.csv：<b>5/6</b> 场（一致 2 / 背离 3）｜只作对照，不改判向</div><div>⚠️ qxc_20261216.csv 不存在（本轮未采集，降级）→ 不计入任何结论</div><div>⚠️ 勘误（上游未改，本页未改冻结CSV）：上一批 `judge_1216.py` 曾硬编码读取更早一批的外脑初判文件 → predictions CSV「信号」列中部分场次的『外部AI(外脑初判)分歧』为跨批误标；本页 AI 徽章与二次修正备注按本批外脑初判文件现算，以本页为准</div></div></div>
+<div class="card" style="border-left:4px solid var(--gold)"><div class="card-title">📋 本轮数据源与缺口（自动现算 · 缺失即标降级 · 不编造）</div><div style="font-size:12px;line-height:2"><div>✅ 主数据 predictions_20261216_4matches.csv（4 场：004-007）· 台账 betting_sim_ledger.csv（133 行，末行余额 8570.10 现算）</div><div>✅ 判据 judge_1216.csv（4 场：λ/去水概率/让球盘/澳门欧赔）</div><div>✅ 赔率轨迹 odds_1216.csv + trajectory_view_1216.csv（4 场采集，本批消费 004-007）</div><div>✅ 伤停 verify_injury_1216.csv：4/4 场即嗨**带位置**有数据</div><div>✅ 必发资金 / H2H 近5 来源 extra_1216.csv：4/4 场有数据</div><div>✅ 特征层 features_1216.csv / features_core_1216.csv：4/4 场有数据</div><div>✅ 多源权威 authority_20261216.csv / authority_verify_20261216.csv：4 条判定</div><div>🚫 understat_live_20261216.csv：不存在 → xG 无源，页面显示「—」（不用替代值）</div><div>✅ 外脑初判（两遍制）first_pass_20261216_late.csv：<b>3/4</b> 场（一致 1 / 背离 2）｜只作对照，不改判向</div><div>⚠️ qxc_20261216.csv 不存在（本轮未采集，降级）→ 不计入任何结论</div><div>⚠️ 勘误（上游未改，本页未改冻结CSV）：上一批 `judge_1216.py` 曾硬编码读取更早一批的外脑初判文件 → predictions CSV「信号」列中部分场次的『外部AI(外脑初判)分歧』为跨批误标；本页 AI 徽章与二次修正备注按本批外脑初判文件现算，以本页为准</div></div></div>
 <!--DATASRC-END-->
 <details class="filterbar" id="filterBar"><summary style="cursor:pointer;font-weight:700;font-size:14px;padding:4px 2px;color:var(--t2)">⚙️ 筛选 / 排序（点击展开） · <span id="filterState" class="num" style="color:var(--t3)">已生效：全部 · 不限可投</span></summary><div style="margin-top:6px">
     <div class="seg" id="groupSeg">
-      <button class="on" onclick="setG('全部',this)" data-fc="全部">全部组 (6)</button>
+      <button class="on" onclick="setG('全部',this)" data-fc="全部">全部组 (4)</button>
       <button class="g-A" onclick="setG('A',this)" data-fc="A" data-fc-zero="1">A 组 (0)</button>
       <button class="g-B" onclick="setG('B',this)" data-fc="B" data-fc-zero="1">B 组 (0)</button>
-      <button class="g-C" onclick="setG('C',this)" data-fc="C">C 组 (1)</button>
-      <button class="g-D" onclick="setG('D',this)" data-fc="D">D 组 (5)</button>
+      <button class="g-C" onclick="setG('C',this)" data-fc="C">C 组 (2)</button>
+      <button class="g-D" onclick="setG('D',this)" data-fc="D">D 组 (2)</button>
       <button class="g-E" onclick="setG('E',this)" data-fc="E" data-fc-zero="1">E 组 (0)</button>
     </div>
     <div class="tools">
@@ -775,9 +776,9 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
       <button class="toolbtn" onclick="toggleAll(false)">收起</button>
       <button class="toolbtn" onclick="copyAll()">📨 复制整批</button>
     </div>
-    <div class="result-count"><span id="countLine">显示 6 / 6 场</span><span id="sortHint"></span></div>
+    <div class="result-count"><span id="countLine">显示 4 / 4 场</span><span id="sortHint"></span></div>
   </div></details>
-  <div class="idxbar" role="navigation" aria-label="场次索引：点编号跳到该场" style="margin:8px 2px 0;display:flex;flex-wrap:wrap;align-items:center"><span style="font-size:12px;color:var(--t3);margin-right:6px">#️⃣ 场次索引</span><a href="#m001" class="idxlink" style="display:inline-block;min-width:34px;text-align:center;padding:3px 6px;margin:3px 3px 0 0;border-radius:8px;text-decoration:none;background:var(--card2,#0000000d);color:var(--t2);font-size:12px">001</a><a href="#m002" class="idxlink" style="display:inline-block;min-width:34px;text-align:center;padding:3px 6px;margin:3px 3px 0 0;border-radius:8px;text-decoration:none;background:var(--card2,#0000000d);color:var(--t2);font-size:12px">002</a><a href="#m004" class="idxlink" style="display:inline-block;min-width:34px;text-align:center;padding:3px 6px;margin:3px 3px 0 0;border-radius:8px;text-decoration:none;background:var(--card2,#0000000d);color:var(--t2);font-size:12px">004</a><a href="#m005" class="idxlink" style="display:inline-block;min-width:34px;text-align:center;padding:3px 6px;margin:3px 3px 0 0;border-radius:8px;text-decoration:none;background:var(--card2,#0000000d);color:var(--t2);font-size:12px">005</a><a href="#m006" class="idxlink" style="display:inline-block;min-width:34px;text-align:center;padding:3px 6px;margin:3px 3px 0 0;border-radius:8px;text-decoration:none;background:var(--card2,#0000000d);color:var(--t2);font-size:12px">006</a><a href="#m007" class="idxlink" style="display:inline-block;min-width:34px;text-align:center;padding:3px 6px;margin:3px 3px 0 0;border-radius:8px;text-decoration:none;background:var(--card2,#0000000d);color:var(--t2);font-size:12px">007</a></div>
+  <div class="idxbar" role="navigation" aria-label="场次索引：点编号跳到该场" style="margin:8px 2px 0;display:flex;flex-wrap:wrap;align-items:center"><span style="font-size:12px;color:var(--t3);margin-right:6px">#️⃣ 场次索引</span><a href="#m004" class="idxlink" style="display:inline-block;min-width:34px;text-align:center;padding:3px 6px;margin:3px 3px 0 0;border-radius:8px;text-decoration:none;background:var(--card2,#0000000d);color:var(--t2);font-size:12px">004</a><a href="#m005" class="idxlink" style="display:inline-block;min-width:34px;text-align:center;padding:3px 6px;margin:3px 3px 0 0;border-radius:8px;text-decoration:none;background:var(--card2,#0000000d);color:var(--t2);font-size:12px">005</a><a href="#m006" class="idxlink" style="display:inline-block;min-width:34px;text-align:center;padding:3px 6px;margin:3px 3px 0 0;border-radius:8px;text-decoration:none;background:var(--card2,#0000000d);color:var(--t2);font-size:12px">006</a><a href="#m007" class="idxlink" style="display:inline-block;min-width:34px;text-align:center;padding:3px 6px;margin:3px 3px 0 0;border-radius:8px;text-decoration:none;background:var(--card2,#0000000d);color:var(--t2);font-size:12px">007</a></div>
 
   <div id="list"></div>
 </div>
@@ -877,535 +878,10 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <div class="toast" id="toast"></div>
 
 <script>function ovRender(){var g={A:0,B:0,C:0,D:0,E:0};MATCHES.forEach(function(m){var x=m.group||"E";g[x]=(g[x]||0)+1});var f=function(id,v){var e=document.getElementById(id);if(e)e.textContent=v};f("ovMore","A "+g.A+" · B "+g.B+" · C "+g.C+" · D "+g.D+" · E "+g.E);f("ovTotal",MATCHES.length);f("ovA",g.A);f("ovB",g.B);f("ovC",g.C);f("ovD",g.D);f("ovE",g.E);f("ovRev",0);f("ovInj","100%")};window.addEventListener("load",ovRender);</script><script>
-/* ===== 数据：与原静态页 6 场完全一致，未新增/虚构字段 ===== */
+/* ===== 数据：与原静态页 4 场完全一致，未新增/虚构字段 ===== */
 var BANKROLL=8570.10;
-var DEGRADE=["⚠️降级版：主队伤停、客队伤停 仅即嗨单源→最高C组(第十六章)｜EV源=市场锚+SOP(p=0.430)｜竞彩赔率=1.55(竞彩真价)｜澳门EV=-23.5%"];
+var DEGRADE=["⚠️降级版：主队伤停、客队伤停 仅即嗨单源→最高C组(第十六章)｜EV源=市场锚+SOP(p=0.390)｜竞彩赔率=1.55(竞彩真价)｜澳门EV=-30.6%"];
 var MATCHES=[
- {
-  "id": "001",
-  "group": "D",
-  "league": "日职",
-  "home": "大阪钢巴",
-  "away": "柏太阳神",
-  "ai": {
-   "side": "客胜",
-   "p": 43
-  },
-  "fix": {
-   "side": "客胜",
-   "p": 35,
-   "note": "【市场基准】两遍一致（初版客胜 43%）",
-   "down": false,
-   "rev": false
-  },
-  "pick": "客胜",
-  "conf": 35,
-  "scores": [
-   [
-    "0-1",
-    11
-   ],
-   [
-    "1-2",
-    9
-   ],
-   [
-    "1-1",
-    13
-   ]
-  ],
-  "cold": [
-   "1-1"
-  ],
-  "degr": [],
-  "lamps": [
-   {
-    "k": "①",
-    "n": "轨迹/形态",
-    "s": "ok",
-    "t": "轨迹支持",
-    "v": "轨迹 主升水"
-   },
-   {
-    "k": "②",
-    "n": "伤停",
-    "s": "ok",
-    "t": "伤停已核实",
-    "v": "主客共 13 人"
-   },
-   {
-    "k": "③",
-    "n": "R 规律",
-    "s": "warn",
-    "t": "R 规律未命中",
-    "v": "未命中R规律(+0)"
-   },
-   {
-    "k": "④",
-    "n": "DC 背离",
-    "s": "off",
-    "t": "DC 无信号",
-    "v": "DC背离:166家看好主胜强共识→跟欧洲改判主胜(原"
-   },
-   {
-    "k": "⑤",
-    "n": "五维",
-    "s": "warn",
-    "t": "五维 2/5 维",
-    "v": "五维01100(诱盘2维-5)"
-   }
-  ],
-  "gates": [
-   {
-    "t": "正 EV（竞彩口径）",
-    "ok": false,
-    "v": "EV -27.60%",
-    "why": "只投正 EV —— **竞彩口径**（澳门口径需 >7.83% 才等价，见 jc_caliber）"
-   },
-   {
-    "t": "置信 ≥55%",
-    "ok": false,
-    "v": "置信 35%",
-    "why": "置信<55% 不投单关"
-   },
-   {
-    "t": "非 D 组",
-    "ok": false,
-    "v": "D 组",
-    "why": "D 组不投"
-   },
-   {
-    "t": "非 B3 档",
-    "ok": true,
-    "v": "未触发",
-    "why": "1.50-1.80 档无 SOP 增量 ⇒ 禁单关"
-   },
-   {
-    "t": "串关 EV≥5%（竞彩口径）",
-    "ok": false,
-    "v": "EV -27.60%",
-    "why": "EV<5% 不入串 —— **竞彩口径**（等价于澳门口径 13.22%，见 `02` A40）"
-   },
-   {
-    "t": "三比分落齐",
-    "ok": true,
-    "v": "3 个比分",
-    "why": "防冷须落地第三比分（踩坑#69）"
-   }
-  ],
-  "market": [
-   28,
-   24,
-   48
-  ],
-  "model": 43,
-  "delta": "模型看低 -5pt",
-  "bf": [
-   36,
-   55,
-   9
-  ],
-  "h2h": [],
-  "guard": "平局高发(日职)防平; 主队多伤防冷；五维诱盘2维→防冷",
-  "bet": "不投",
-  "bettable": false,
-  "ah": "让-0.50(主0.91/客0.97)",
-  "odds": [
-   3.45,
-   4.0,
-   1.97
-  ],
-  "inj": [
-   9,
-   4
-  ],
-  "injunk": [],
-  "injTxt": "9/4",
-  "ev": -27.6,
-  "sig": [
-   "轨迹 主升水",
-   "形态:让球-0.5→-0.5(平台)",
-   "主3.45→3.65(波动)",
-   "客1.97→1.94(波动)",
-   "155家166降强共识(看好主)",
-   "必发主3.84量4500",
-   "平1.97量6900",
-   "客4.09量1100",
-   "H2H 无H2H",
-   "主伤锋×5, 卫门×2, 中卫×2",
-   "客伤中卫×1, 锋×1, 中场×2",
-   "④DC背离:166家看好主胜强共识→跟欧洲改判主胜(原客胜)",
-   "①临场反向(主升客降)与主胜判向冲突-5",
-   "④竞彩与澳门一致(-4.6pt)加权+2｜③未命中R规律(+0)｜⑤五维01100(诱盘2维-5)｜⚠️降级版：主队伤停、客队伤停 仅即嗨单源→最高C组(第十六章)｜EV源=市场锚+SOP(p=0.450)｜竞彩赔率=1.61(竞彩真价)｜澳门EV=-11.4%"
-  ],
-  "core": {
-   "xh": "—",
-   "xa": "—",
-   "ih": 9,
-   "ia": 4,
-   "lam": "1.04/1.51",
-   "rh": "—",
-   "ra": "—",
-   "bf": "36/55/9"
-  },
-  "injpos": "主缺左边锋2、中锋2、右边锋1、守门员1、中卫2、右后卫1；客缺中卫1、右边锋1、后腰2",
-  "injdeg": "",
-  "goal": [
-   9,
-   17,
-   27,
-   22,
-   14,
-   12
-  ],
-  "feat": {
-   "xg": "",
-   "elo": "",
-   "eloD": "",
-   "roll": "—/— vs —/—",
-   "xgstd": "STD(赛季累计场均；Understat现行接口无逐场 → 滚动窗口用进球代替)",
-   "observe": "样本<30 的观察项：仅展示/仅积累，**不纳入正式决策**",
-   "rest": "",
-   "rho": "-0.04",
-   "rhoSrc": "全局ρ(该联赛样本不足)",
-   "rot": "",
-   "sig2": "防漏 主×1.30/客×1.30; 缺阵影响值 主0.590/客0.296(攻防加权0.7/0.3); 必发资金平55%",
-   "hbonus": "0",
-   "form": ""
-  },
-  "srcs": [
-   {
-    "n": "即嗨API",
-    "u": "https://api-node.jihai8.com/api/zq/information?matchId=3000550",
-    "t": "12-16 12:30",
-    "c": "中",
-    "f": "主队伤停",
-    "p": "2"
-   },
-   {
-    "n": "即嗨API",
-    "u": "https://api-node.jihai8.com/api/zq/information?matchId=3000550",
-    "t": "12-16 12:30",
-    "c": "中",
-    "f": "客队伤停",
-    "p": "2"
-   },
-   {
-    "n": "即嗨API",
-    "u": "https://api-node.jihai8.com/api/zq/lineup?matchId=3000550",
-    "t": "12-16 12:30",
-    "c": "低",
-    "f": "主队首发",
-    "p": "2"
-   },
-   {
-    "n": "即嗨API",
-    "u": "https://api-node.jihai8.com/api/zq/lineup?matchId=3000550",
-    "t": "12-16 12:30",
-    "c": "低",
-    "f": "客队首发",
-    "p": "2"
-   },
-   {
-    "n": "Understat",
-    "u": "https://understat.com/",
-    "t": "12-16 12:30",
-    "c": "低",
-    "f": "主队场均xG",
-    "p": "2"
-   },
-   {
-    "n": "Understat",
-    "u": "https://understat.com/",
-    "t": "12-16 12:30",
-    "c": "低",
-    "f": "客队场均xG",
-    "p": "2"
-   },
-   {
-    "n": "Transfermarkt",
-    "u": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=大阪钢巴",
-    "t": "12-16 12:30",
-    "c": "低",
-    "f": "主队总身价",
-    "p": "2"
-   },
-   {
-    "n": "Transfermarkt",
-    "u": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Kashiwa+Reysol",
-    "t": "12-16 12:30",
-    "c": "低",
-    "f": "客队总身价",
-    "p": "2"
-   }
-  ],
-  "srcline": "3 个独立源 / 8 条事实",
-  "srcok": "❌ 关键数据缺官方/权威媒体源"
- },
- {
-  "id": "002",
-  "group": "D",
-  "league": "日职",
-  "home": "鹿岛鹿角",
-  "away": "町田泽维亚",
-  "ai": {
-   "side": "主胜",
-   "p": 44
-  },
-  "fix": {
-   "side": "主胜",
-   "p": 40,
-   "note": "【市场基准】两遍一致（初版主胜 44%）",
-   "down": false,
-   "rev": false
-  },
-  "pick": "主胜",
-  "conf": 40,
-  "scores": [
-   [
-    "1-0",
-    7
-   ],
-   [
-    "2-1",
-    6
-   ],
-   [
-    "1-1",
-    14
-   ]
-  ],
-  "cold": [
-   "1-1"
-  ],
-  "degr": [],
-  "lamps": [
-   {
-    "k": "①",
-    "n": "轨迹/形态",
-    "s": "ok",
-    "t": "轨迹支持",
-    "v": "轨迹 主降水"
-   },
-   {
-    "k": "②",
-    "n": "伤停",
-    "s": "off",
-    "t": "伤停无源（降级）",
-    "v": "本轮未获取"
-   },
-   {
-    "k": "③",
-    "n": "R 规律",
-    "s": "off",
-    "t": "R 规律无信号",
-    "v": "R5背离-14.2pt以盘口为准(+0)"
-   },
-   {
-    "k": "④",
-    "n": "DC 背离",
-    "s": "off",
-    "t": "DC 无信号",
-    "v": "DC背离:149家看好主胜强共识→跟欧洲改判主胜(原"
-   },
-   {
-    "k": "⑤",
-    "n": "五维",
-    "s": "warn",
-    "t": "五维 2/5 维",
-    "v": "五维01100(诱盘2维-5)"
-   }
-  ],
-  "gates": [
-   {
-    "t": "正 EV（竞彩口径）",
-    "ok": false,
-    "v": "EV -17.80%",
-    "why": "只投正 EV —— **竞彩口径**（澳门口径需 >7.83% 才等价，见 jc_caliber）"
-   },
-   {
-    "t": "置信 ≥55%",
-    "ok": false,
-    "v": "置信 40%",
-    "why": "置信<55% 不投单关"
-   },
-   {
-    "t": "非 D 组",
-    "ok": false,
-    "v": "D 组",
-    "why": "D 组不投"
-   },
-   {
-    "t": "非 B3 档",
-    "ok": true,
-    "v": "未触发",
-    "why": "1.50-1.80 档无 SOP 增量 ⇒ 禁单关"
-   },
-   {
-    "t": "串关 EV≥5%（竞彩口径）",
-    "ok": false,
-    "v": "EV -17.80%",
-    "why": "EV<5% 不入串 —— **竞彩口径**（等价于澳门口径 13.22%，见 `02` A40）"
-   },
-   {
-    "t": "三比分落齐",
-    "ok": true,
-    "v": "3 个比分",
-    "why": "防冷须落地第三比分（踩坑#69）"
-   }
-  ],
-  "market": [
-   38,
-   28,
-   35
-  ],
-  "model": 44,
-  "delta": "模型看高 +6pt",
-  "bf": [
-   24,
-   31,
-   46
-  ],
-  "h2h": [],
-  "guard": "平局高发(日职)防平; 主队多伤防冷；五维诱盘2维→防冷",
-  "bet": "不投",
-  "bettable": false,
-  "ah": "让0.00(主0.85/客1.03)",
-  "odds": [
-   2.51,
-   3.45,
-   2.75
-  ],
-  "inj": [
-   4,
-   0
-  ],
-  "injunk": [
-   "客"
-  ],
-  "injTxt": "4/?（含未获取·降级）",
-  "ev": -17.8,
-  "sig": [
-   "轨迹 主降水",
-   "客升水",
-   "形态:让球0→0(平台)",
-   "主2.51→2.45(平台)",
-   "客2.75→2.81(平台)",
-   "155家149降强共识(看好主)",
-   "必发主2.59量4000",
-   "平2.94量5200",
-   "客3.54量7800",
-   "H2H 无H2H",
-   "主伤卫门×1, 中卫×1, 中场×2",
-   "客伤其他×1",
-   "λ合成修正(主胜→客胜, λ0.94/1.50)",
-   "④DC背离:149家看好主胜强共识→跟欧洲改判主胜(原客胜)",
-   "④竞彩与澳门一致(-0.5pt)加权+2｜③R5背离-14.2pt以盘口为准(+0)｜⑤五维01100(诱盘2维-5)｜⚠️降级版：主队伤停、客队伤停 仅即嗨单源→最高C组(第十六章)｜EV源=市场锚+SOP(p=0.350)｜竞彩赔率=2.35(竞彩真价)｜澳门EV=-12.2%"
-  ],
-  "core": {
-   "xh": "—",
-   "xa": "—",
-   "ih": 4,
-   "ia": "—",
-   "lam": "0.94/1.50",
-   "rh": "—",
-   "ra": "—",
-   "bf": "24/31/46"
-  },
-  "injpos": "主缺左后卫1、中卫1、中前卫1、后腰1",
-  "injdeg": "即嗨带位置字段未取到；已用补充源名单替代（—·中文补充四级·参考级）⇒ **位置系数未施加（保守×1.00）**，该场仍按材料不足封顶 C：客队",
-  "goal": [
-   10,
-   19,
-   27,
-   21,
-   13,
-   10
-  ],
-  "feat": {
-   "xg": "",
-   "elo": "",
-   "eloD": "",
-   "roll": "—/— vs —/—",
-   "xgstd": "STD(赛季累计场均；Understat现行接口无逐场 → 滚动窗口用进球代替)",
-   "observe": "样本<30 的观察项：仅展示/仅积累，**不纳入正式决策**",
-   "rest": "",
-   "rho": "-0.04",
-   "rhoSrc": "全局ρ(该联赛样本不足)",
-   "rot": "",
-   "sig2": "防漏 主×1.30/客×1.00; 缺阵影响值 主0.285/客0.000(攻防加权0.7/0.3); 必发资金客46%",
-   "hbonus": "0",
-   "form": ""
-  },
-  "srcs": [
-   {
-    "n": "即嗨API",
-    "u": "https://api-node.jihai8.com/api/zq/information?matchId=3000551",
-    "t": "12-16 12:30",
-    "c": "中",
-    "f": "主队伤停",
-    "p": "2"
-   },
-   {
-    "n": "即嗨API",
-    "u": "https://api-node.jihai8.com/api/zq/information?matchId=3000551",
-    "t": "12-16 12:30",
-    "c": "中",
-    "f": "客队伤停",
-    "p": "2"
-   },
-   {
-    "n": "即嗨API",
-    "u": "https://api-node.jihai8.com/api/zq/lineup?matchId=3000551",
-    "t": "12-16 12:30",
-    "c": "低",
-    "f": "主队首发",
-    "p": "2"
-   },
-   {
-    "n": "即嗨API",
-    "u": "https://api-node.jihai8.com/api/zq/lineup?matchId=3000551",
-    "t": "12-16 12:30",
-    "c": "低",
-    "f": "客队首发",
-    "p": "2"
-   },
-   {
-    "n": "Understat",
-    "u": "https://understat.com/",
-    "t": "12-16 12:30",
-    "c": "低",
-    "f": "主队场均xG",
-    "p": "2"
-   },
-   {
-    "n": "Understat",
-    "u": "https://understat.com/",
-    "t": "12-16 12:30",
-    "c": "低",
-    "f": "客队场均xG",
-    "p": "2"
-   },
-   {
-    "n": "Transfermarkt",
-    "u": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=鹿岛鹿角",
-    "t": "12-16 12:30",
-    "c": "低",
-    "f": "主队总身价",
-    "p": "2"
-   },
-   {
-    "n": "Transfermarkt",
-    "u": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=町田泽维亚",
-    "t": "12-16 12:30",
-    "c": "低",
-    "f": "客队总身价",
-    "p": "2"
-   }
-  ],
-  "srcline": "3 个独立源 / 8 条事实",
-  "srcok": "❌ 关键数据缺官方/权威媒体源"
- },
  {
   "id": "004",
   "group": "D",
@@ -1414,17 +890,17 @@ var MATCHES=[
   "away": "桑德兰",
   "ai": {
    "side": "主胜",
-   "p": 42
+   "p": 41
   },
   "fix": {
    "side": "主胜",
-   "p": 40,
-   "note": "【市场基准】两遍一致（初版主胜 42%）",
+   "p": 44,
+   "note": "【市场基准】两遍一致（初版主胜 41%）",
    "down": false,
    "rev": false
   },
   "pick": "主胜",
-  "conf": 40,
+  "conf": 44,
   "scores": [
    [
     "1-0",
@@ -1449,7 +925,7 @@ var MATCHES=[
     "n": "轨迹/形态",
     "s": "ok",
     "t": "轨迹支持",
-    "v": "轨迹 客升水"
+    "v": "轨迹 客降水"
    },
    {
     "k": "②",
@@ -1470,7 +946,7 @@ var MATCHES=[
     "n": "DC 背离",
     "s": "off",
     "t": "DC 无信号",
-    "v": "DC背离:166家看衰主胜强共识→跟欧洲改判客胜(原"
+    "v": "DC背离:146家看衰主胜强共识→跟欧洲改判客胜(原"
    },
    {
     "k": "⑤",
@@ -1484,13 +960,13 @@ var MATCHES=[
    {
     "t": "正 EV（竞彩口径）",
     "ok": false,
-    "v": "EV -16.40%",
+    "v": "EV -8.80%",
     "why": "只投正 EV —— **竞彩口径**（澳门口径需 >7.83% 才等价，见 jc_caliber）"
    },
    {
     "t": "置信 ≥55%",
     "ok": false,
-    "v": "置信 40%",
+    "v": "置信 44%",
     "why": "置信<55% 不投单关"
    },
    {
@@ -1508,7 +984,7 @@ var MATCHES=[
    {
     "t": "串关 EV≥5%（竞彩口径）",
     "ok": false,
-    "v": "EV -16.40%",
+    "v": "EV -8.80%",
     "why": "EV<5% 不入串 —— **竞彩口径**（等价于澳门口径 13.22%，见 `02` A40）"
    },
    {
@@ -1526,9 +1002,9 @@ var MATCHES=[
   "model": 44,
   "delta": "接近市场 -3pt",
   "bf": [
-   69,
-   25,
-   6
+   68,
+   23,
+   9
   ],
   "h2h": [],
   "guard": "五维诱盘2维→防冷",
@@ -1546,21 +1022,22 @@ var MATCHES=[
   ],
   "injunk": [],
   "injTxt": "3/10",
-  "ev": -16.4,
+  "ev": -8.8,
   "sig": [
-   "轨迹 客升水",
-   "形态:让球0.5→0.5(平台)",
-   "主2.04→2.06(平台)",
-   "客3.6→3.65(平台)",
-   "155家166升强共识(看衰主)",
-   "必发主2.14量222600",
-   "平3.79量79700",
-   "客3.59量21000",
+   "轨迹 客降水",
+   "形态:让球0.5→0.5(波动)",
+   "主2.04→2.06(波动)",
+   "客3.6→3.55(单调降)",
+   "155家152降强共识(看好主)",
+   "必发主2.14量277800",
+   "平3.84量91700",
+   "客3.79量36500",
    "H2H 无H2H",
    "主伤中卫×1, 卫门×1, 锋×1",
    "客伤锋×5, 中场×3, 中卫×2",
-   "④DC背离:166家看衰主胜强共识→跟欧洲改判客胜(原主胜)",
-   "④竞彩与澳门一致(-0.8pt)加权+2｜③未命中R规律(+0)｜⑤五维01100(诱盘2维-5)｜EV源=市场锚+SOP(p=0.440)｜竞彩赔率=1.90(竞彩真价)｜澳门EV=-10.2%"
+   "④DC背离:146家看衰主胜强共识→跟欧洲改判客胜(原主胜)",
+   "①客降水支持客胜加权+4",
+   "④竞彩与澳门一致(-0.8pt)加权+2｜③未命中R规律(+0)｜⑤五维01100(诱盘2维-5)｜EV源=市场锚+SOP(p=0.480)｜竞彩赔率=1.90(竞彩真价)｜澳门EV=-2.1%"
   ],
   "core": {
    "xh": "1.84",
@@ -1570,7 +1047,7 @@ var MATCHES=[
    "lam": "1.54/0.92",
    "rh": "—",
    "ra": "—",
-   "bf": "69/25/6"
+   "bf": "68/23/9"
   },
   "injpos": "主缺中卫1、左后卫1、右边锋1；客缺中锋2、后腰1、左边锋1、中卫2、中前卫2、右边锋2",
   "injdeg": "",
@@ -1593,7 +1070,7 @@ var MATCHES=[
    "rho": "-0.04",
    "rhoSrc": "全局ρ(该联赛样本不足)",
    "rot": "",
-   "sig2": "xG差+0.21(STD口径); Elo差+35; 防漏 主×1.14/客×1.14; 缺阵影响值 主0.248/客0.598(攻防加权0.7/0.3); 必发资金主69%",
+   "sig2": "xG差+0.21(STD口径); Elo差+35; 防漏 主×1.14/客×1.14; 缺阵影响值 主0.248/客0.598(攻防加权0.7/0.3); 必发资金主68%",
    "hbonus": "0",
    "form": ""
   },
@@ -1601,7 +1078,7 @@ var MATCHES=[
    {
     "n": "FPL官方API",
     "u": "https://fantasy.premierleague.com/api/bootstrap-static/",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "高",
     "f": "主队英超官方登记",
     "p": "1"
@@ -1609,7 +1086,7 @@ var MATCHES=[
    {
     "n": "FPL官方API",
     "u": "https://fantasy.premierleague.com/api/bootstrap-static/#CRY",
-    "t": "12-16 12:32:50",
+    "t": "12-16 18:27:14",
     "c": "高",
     "f": "主队伤停",
     "p": "1"
@@ -1617,7 +1094,7 @@ var MATCHES=[
    {
     "n": "FPL官方API",
     "u": "https://fantasy.premierleague.com/api/bootstrap-static/#SUN",
-    "t": "12-16 12:32:50",
+    "t": "12-16 18:27:14",
     "c": "高",
     "f": "客队伤停",
     "p": "1"
@@ -1625,7 +1102,7 @@ var MATCHES=[
    {
     "n": "即嗨API",
     "u": "https://api-node.jihai8.com/api/zq/information?matchId=3107945",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "中",
     "f": "主队伤停",
     "p": "2"
@@ -1633,7 +1110,7 @@ var MATCHES=[
    {
     "n": "即嗨API",
     "u": "https://api-node.jihai8.com/api/zq/information?matchId=3107945",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "中",
     "f": "客队伤停",
     "p": "2"
@@ -1641,7 +1118,7 @@ var MATCHES=[
    {
     "n": "即嗨API",
     "u": "https://api-node.jihai8.com/api/zq/lineup?matchId=3107945",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "中",
     "f": "主队首发",
     "p": "2"
@@ -1649,7 +1126,7 @@ var MATCHES=[
    {
     "n": "即嗨API",
     "u": "https://api-node.jihai8.com/api/zq/lineup?matchId=3107945",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "中",
     "f": "客队首发",
     "p": "2"
@@ -1657,7 +1134,7 @@ var MATCHES=[
    {
     "n": "Understat",
     "u": "https://understat.com/",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "低",
     "f": "主队场均xG",
     "p": "2"
@@ -1665,7 +1142,7 @@ var MATCHES=[
    {
     "n": "Understat",
     "u": "https://understat.com/",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "中",
     "f": "主队场均xGA",
     "p": "2"
@@ -1673,7 +1150,7 @@ var MATCHES=[
    {
     "n": "Understat",
     "u": "https://understat.com/",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "低",
     "f": "客队场均xG",
     "p": "2"
@@ -1681,7 +1158,7 @@ var MATCHES=[
    {
     "n": "Understat",
     "u": "https://understat.com/",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "中",
     "f": "客队场均xGA",
     "p": "2"
@@ -1689,7 +1166,7 @@ var MATCHES=[
    {
     "n": "Transfermarkt",
     "u": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Crystal+Palace",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "低",
     "f": "主队总身价",
     "p": "2"
@@ -1697,7 +1174,7 @@ var MATCHES=[
    {
     "n": "Transfermarkt",
     "u": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Sunderland",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "低",
     "f": "客队总身价",
     "p": "2"
@@ -1714,12 +1191,12 @@ var MATCHES=[
   "away": "伯恩茅斯",
   "ai": {
    "side": "主胜",
-   "p": 53
+   "p": 52
   },
   "fix": {
    "side": "主胜",
    "p": 30,
-   "note": "【市场基准】两遍一致（初版主胜 53%）",
+   "note": "【市场基准】两遍一致（初版主胜 52%）",
    "down": false,
    "rev": false
   },
@@ -1770,7 +1247,7 @@ var MATCHES=[
     "n": "DC 背离",
     "s": "off",
     "t": "DC 无信号",
-    "v": "DC背离:323家看衰主胜强共识→跟欧洲改判平(原主"
+    "v": "DC背离:349家看衰主胜强共识→跟欧洲改判平(原主"
    },
    {
     "k": "⑤",
@@ -1827,8 +1304,8 @@ var MATCHES=[
   "delta": "模型看低 -14pt",
   "bf": [
    59,
-   21,
-   21
+   23,
+   18
   ],
   "h2h": [],
   "guard": "五维诱盘3维→防冷",
@@ -1852,16 +1329,16 @@ var MATCHES=[
    "主升水",
    "客降水",
    "形态:让球0.75→0.5(平台)",
-   "主1.68→1.91(单调升)",
-   "客4.95→3.75(单调降)",
-   "155家323升强共识(看衰主)",
-   "必发主1.95量79200",
-   "平4.19量27600",
-   "客4.09量27800",
+   "主1.68→2.02(单调升)",
+   "客4.95→3.35(单调降)",
+   "155家349升强共识(看衰主)",
+   "必发主2.09量163700",
+   "平3.7量64500",
+   "客4量51300",
    "H2H 无H2H",
    "主伤锋×2, 中场×2, 卫门×2, 中卫×2",
    "客伤卫门×2, 中场×1, 中卫×1",
-   "④DC背离:323家看衰主胜强共识→跟欧洲改判平(原主胜)",
+   "④DC背离:349家看衰主胜强共识→跟欧洲改判平(原主胜)",
    "④竞彩与澳门一致(-4.0pt)加权+2｜③R1主胜过热",
    "R3主队8伤诱盘(-8)｜⑤五维01101(诱盘3维-10)｜EV源=市场锚+SOP(p=0.410)｜竞彩赔率=1.65(竞彩真价)｜澳门EV=-31.1%"
   ],
@@ -1873,7 +1350,7 @@ var MATCHES=[
    "lam": "1.55/1.02",
    "rh": "—",
    "ra": "—",
-   "bf": "59/21/21"
+   "bf": "59/23/18"
   },
   "injpos": "主缺左边锋1、后腰2、守门员1、中锋1、中卫2、右后卫1；客缺右后卫2、中前卫1、中卫1",
   "injdeg": "",
@@ -1904,7 +1381,7 @@ var MATCHES=[
    {
     "n": "FPL官方API",
     "u": "https://fantasy.premierleague.com/api/bootstrap-static/",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "高",
     "f": "主队英超官方登记",
     "p": "1"
@@ -1912,7 +1389,7 @@ var MATCHES=[
    {
     "n": "FPL官方API",
     "u": "https://fantasy.premierleague.com/api/bootstrap-static/#LIV",
-    "t": "12-16 12:32:50",
+    "t": "12-16 18:27:14",
     "c": "高",
     "f": "主队伤停",
     "p": "1"
@@ -1920,7 +1397,7 @@ var MATCHES=[
    {
     "n": "FPL官方API",
     "u": "https://fantasy.premierleague.com/api/bootstrap-static/#BOU",
-    "t": "12-16 12:32:50",
+    "t": "12-16 18:27:14",
     "c": "高",
     "f": "客队伤停",
     "p": "1"
@@ -1928,7 +1405,7 @@ var MATCHES=[
    {
     "n": "即嗨API",
     "u": "https://api-node.jihai8.com/api/zq/information?matchId=3107946",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "中",
     "f": "主队伤停",
     "p": "2"
@@ -1936,7 +1413,7 @@ var MATCHES=[
    {
     "n": "即嗨API",
     "u": "https://api-node.jihai8.com/api/zq/information?matchId=3107946",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "中",
     "f": "客队伤停",
     "p": "2"
@@ -1944,7 +1421,7 @@ var MATCHES=[
    {
     "n": "即嗨API",
     "u": "https://api-node.jihai8.com/api/zq/lineup?matchId=3107946",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "中",
     "f": "主队首发",
     "p": "2"
@@ -1952,7 +1429,7 @@ var MATCHES=[
    {
     "n": "即嗨API",
     "u": "https://api-node.jihai8.com/api/zq/lineup?matchId=3107946",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "中",
     "f": "客队首发",
     "p": "2"
@@ -1960,7 +1437,7 @@ var MATCHES=[
    {
     "n": "Understat",
     "u": "https://understat.com/",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "低",
     "f": "主队场均xG",
     "p": "2"
@@ -1968,7 +1445,7 @@ var MATCHES=[
    {
     "n": "Understat",
     "u": "https://understat.com/",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "中",
     "f": "主队场均xGA",
     "p": "2"
@@ -1976,7 +1453,7 @@ var MATCHES=[
    {
     "n": "Understat",
     "u": "https://understat.com/",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "低",
     "f": "客队场均xG",
     "p": "2"
@@ -1984,7 +1461,7 @@ var MATCHES=[
    {
     "n": "Understat",
     "u": "https://understat.com/",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "中",
     "f": "客队场均xGA",
     "p": "2"
@@ -1992,7 +1469,7 @@ var MATCHES=[
    {
     "n": "Transfermarkt",
     "u": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Liverpool",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "低",
     "f": "主队总身价",
     "p": "2"
@@ -2000,7 +1477,7 @@ var MATCHES=[
    {
     "n": "Transfermarkt",
     "u": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Bournemouth",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "低",
     "f": "客队总身价",
     "p": "2"
@@ -2017,17 +1494,17 @@ var MATCHES=[
   "away": "佛罗伦萨",
   "ai": {
    "side": "主胜",
-   "p": 55
+   "p": 56
   },
   "fix": {
    "side": "主胜",
-   "p": 33,
-   "note": "【市场基准】两遍一致（初版主胜 55%）",
+   "p": 30,
+   "note": "【市场基准】两遍一致（初版主胜 56%）",
    "down": false,
    "rev": false
   },
   "pick": "主胜",
-  "conf": 33,
+  "conf": 30,
   "scores": [
    [
     "2-1",
@@ -2046,7 +1523,7 @@ var MATCHES=[
    "1-2"
   ],
   "degr": [
-   "⚠️降级版：主队伤停、客队伤停 仅即嗨单源→最高C组(第十六章)｜EV源=市场锚+SOP(p=0.430)｜竞彩赔率=1.55(竞彩真价)｜澳门EV=-23.5%"
+   "⚠️降级版：主队伤停、客队伤停 仅即嗨单源→最高C组(第十六章)｜EV源=市场锚+SOP(p=0.390)｜竞彩赔率=1.55(竞彩真价)｜澳门EV=-30.6%"
   ],
   "lamps": [
    {
@@ -2089,13 +1566,13 @@ var MATCHES=[
    {
     "t": "正 EV（竞彩口径）",
     "ok": false,
-    "v": "EV -33.30%",
+    "v": "EV -39.50%",
     "why": "只投正 EV —— **竞彩口径**（澳门口径需 >7.83% 才等价，见 jc_caliber）"
    },
    {
     "t": "置信 ≥55%",
     "ok": false,
-    "v": "置信 33%",
+    "v": "置信 30%",
     "why": "置信<55% 不投单关"
    },
    {
@@ -2113,7 +1590,7 @@ var MATCHES=[
    {
     "t": "串关 EV≥5%（竞彩口径）",
     "ok": false,
-    "v": "EV -33.30%",
+    "v": "EV -39.50%",
     "why": "EV<5% 不入串 —— **竞彩口径**（等价于澳门口径 13.22%，见 `02` A40）"
    },
    {
@@ -2131,9 +1608,9 @@ var MATCHES=[
   "model": 43,
   "delta": "模型看低 -11pt",
   "bf": [
-   68,
-   6,
-   26
+   72,
+   7,
+   21
   ],
   "h2h": [],
   "guard": "主队多伤防冷；五维诱盘2维→防冷",
@@ -2151,20 +1628,21 @@ var MATCHES=[
   ],
   "injunk": [],
   "injTxt": "5/3",
-  "ev": -33.3,
+  "ev": -39.5,
   "sig": [
    "轨迹 主降水",
    "客升水",
    "形态:让球0.75→0.75(平台)",
-   "主1.78→1.7(平台)",
-   "客4.25→4.7(平台)",
-   "155家287降强共识(看好主)",
-   "必发主1.76量25900",
-   "平5量2200",
-   "客4.59量10100",
+   "主1.78→1.7(拐点(U-V))",
+   "客4.25→4.55(拐点(U-V))",
+   "155家297降强共识(看好主)",
+   "必发主1.75量37900",
+   "平4.9量3800",
+   "客4.5量11200",
    "H2H 无H2H",
    "主伤中卫×2, 卫门×1, 中场×2",
    "客伤中卫×2, 锋×1",
+   "①拐点(U-V)不确定降权-4",
    "④竞彩与澳门一致(+2.6pt)加权+2｜③R1主胜过热",
    "R3主队5伤诱盘(-8)｜⑤五维01001(诱盘2维-5)｜B3档无SOP增量→降C+禁单关(v10)"
   ],
@@ -2176,7 +1654,7 @@ var MATCHES=[
    "lam": "1.65/1.15",
    "rh": "—",
    "ra": "—",
-   "bf": "68/6/26"
+   "bf": "72/7/21"
   },
   "injpos": "主缺中卫2、守门员1、前腰2；客缺中卫2、左边锋1",
   "injdeg": "",
@@ -2199,7 +1677,7 @@ var MATCHES=[
    "rho": "-0.04",
    "rhoSrc": "全局ρ(该联赛样本不足)",
    "rot": "",
-   "sig2": "xG差+0.35(STD口径); Elo差+151; 防漏 主×1.14/客×1.00; 缺阵影响值 主0.237/客0.280(攻防加权0.7/0.3); 必发资金主68%",
+   "sig2": "xG差+0.35(STD口径); Elo差+151; 防漏 主×1.14/客×1.00; 缺阵影响值 主0.237/客0.280(攻防加权0.7/0.3); 必发资金主72%",
    "hbonus": "0",
    "form": ""
   },
@@ -2207,7 +1685,7 @@ var MATCHES=[
    {
     "n": "即嗨API",
     "u": "https://api-node.jihai8.com/api/zq/information?matchId=3094532",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "中",
     "f": "主队伤停",
     "p": "2"
@@ -2215,7 +1693,7 @@ var MATCHES=[
    {
     "n": "即嗨API",
     "u": "https://api-node.jihai8.com/api/zq/information?matchId=3094532",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "中",
     "f": "客队伤停",
     "p": "2"
@@ -2223,7 +1701,7 @@ var MATCHES=[
    {
     "n": "即嗨API",
     "u": "https://api-node.jihai8.com/api/zq/lineup?matchId=3094532",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "低",
     "f": "主队首发",
     "p": "2"
@@ -2231,7 +1709,7 @@ var MATCHES=[
    {
     "n": "即嗨API",
     "u": "https://api-node.jihai8.com/api/zq/lineup?matchId=3094532",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "低",
     "f": "客队首发",
     "p": "2"
@@ -2239,7 +1717,7 @@ var MATCHES=[
    {
     "n": "Understat",
     "u": "https://understat.com/",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "低",
     "f": "主队场均xG",
     "p": "2"
@@ -2247,7 +1725,7 @@ var MATCHES=[
    {
     "n": "Understat",
     "u": "https://understat.com/",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "中",
     "f": "主队场均xGA",
     "p": "2"
@@ -2255,7 +1733,7 @@ var MATCHES=[
    {
     "n": "Understat",
     "u": "https://understat.com/",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "低",
     "f": "客队场均xG",
     "p": "2"
@@ -2263,7 +1741,7 @@ var MATCHES=[
    {
     "n": "Understat",
     "u": "https://understat.com/",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "中",
     "f": "客队场均xGA",
     "p": "2"
@@ -2271,7 +1749,7 @@ var MATCHES=[
    {
     "n": "Transfermarkt",
     "u": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Napoli",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "低",
     "f": "主队总身价",
     "p": "2"
@@ -2279,7 +1757,7 @@ var MATCHES=[
    {
     "n": "Transfermarkt",
     "u": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Fiorentina",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "低",
     "f": "客队总身价",
     "p": "2"
@@ -2290,7 +1768,7 @@ var MATCHES=[
  },
  {
   "id": "007",
-  "group": "D",
+  "group": "C",
   "league": "荷兰杯",
   "home": "PSV埃因霍温",
   "away": "维迪斯",
@@ -2300,13 +1778,13 @@ var MATCHES=[
   },
   "fix": {
    "side": "主胜",
-   "p": 30,
-   "note": "【市场基准】外脑初判未发（单遍）",
+   "p": 47,
+   "note": "【A/B主推】外脑初判未发（单遍）",
    "down": false,
    "rev": false
   },
   "pick": "主胜",
-  "conf": 30,
+  "conf": 47,
   "scores": [
    [
     "3-1",
@@ -2331,7 +1809,7 @@ var MATCHES=[
     "n": "轨迹/形态",
     "s": "ok",
     "t": "轨迹支持",
-    "v": "轨迹 让球降盘"
+    "v": "轨迹 客升水"
    },
    {
     "k": "②",
@@ -2352,7 +1830,7 @@ var MATCHES=[
     "n": "DC 背离",
     "s": "off",
     "t": "DC 无信号",
-    "v": "DC背离:137家看衰主胜强共识→跟欧洲改判平(原主"
+    "v": "竞彩归档缺此场→无确认项"
    },
    {
     "k": "⑤",
@@ -2366,19 +1844,19 @@ var MATCHES=[
    {
     "t": "正 EV（竞彩口径）",
     "ok": false,
-    "v": "EV -36.30%",
+    "v": "EV -33.40%",
     "why": "只投正 EV —— **竞彩口径**（澳门口径需 >7.83% 才等价，见 jc_caliber）"
    },
    {
     "t": "置信 ≥55%",
     "ok": false,
-    "v": "置信 30%",
+    "v": "置信 47%",
     "why": "置信<55% 不投单关"
    },
    {
     "t": "非 D 组",
-    "ok": false,
-    "v": "D 组",
+    "ok": true,
+    "v": "C 组",
     "why": "D 组不投"
    },
    {
@@ -2390,7 +1868,7 @@ var MATCHES=[
    {
     "t": "串关 EV≥5%（竞彩口径）",
     "ok": false,
-    "v": "EV -36.30%",
+    "v": "EV -33.40%",
     "why": "EV<5% 不入串 —— **竞彩口径**（等价于澳门口径 13.22%，见 `02` A40）"
    },
    {
@@ -2405,15 +1883,15 @@ var MATCHES=[
    8,
    5
   ],
-  "model": 43,
-  "delta": "模型看低 -44pt",
+  "model": 44,
+  "delta": "模型看低 -43pt",
   "bf": [
-   15,
-   25,
-   60
+   19,
+   24,
+   57
   ],
   "h2h": [],
-  "guard": "五维诱盘3维→防冷",
+  "guard": "E1超深盘防冷; 主队多伤防冷；五维诱盘3维→防冷",
   "bet": "不投",
   "bettable": false,
   "ah": "让3.00(主0.81/客1.01)",
@@ -2428,22 +1906,22 @@ var MATCHES=[
   ],
   "injunk": [],
   "injTxt": "6/1",
-  "ev": -36.3,
+  "ev": -33.4,
   "sig": [
-   "轨迹 让球降盘",
-   "形态:无轨迹快照（判向须标『轨迹不足』降级，禁当正常）",
-   "155家137升强共识(看衰主)",
-   "必发主1.11量300",
+   "轨迹 客升水",
+   "形态:让球3→3(单调升)",
+   "主1.04→1.05(平台)",
+   "客19→18.5(单调降)",
+   "155家124降强共识(看好主)",
+   "必发主1.08量400",
    "平40量500",
-   "客19.5量1200",
+   "客20量1200",
    "H2H 无H2H",
    "主伤锋×3, 中卫×1, 卫门×1, 中场×1",
    "客伤卫门×1",
-   "④DC背离:137家看衰主胜强共识→跟欧洲改判平(原主胜)",
-   "①时点不足降权-3(快照缺ID期)",
    "④竞彩归档缺此场→无确认项｜③R1主胜过热",
    "R3主队6伤诱盘",
-   "R5背离-13.4pt以盘口为准(-8)｜⑤五维01101(诱盘3维-10)｜⚠️降级版：主队伤停、客队伤停 仅即嗨单源→最高C组(第十六章)｜EV源=市场锚+SOP(p=0.660)｜竞彩赔率=0.96(折算)｜澳门EV=-31.4%"
+   "R5背离-13.4pt以盘口为准(-8)｜⑤五维01101(诱盘3维-10)｜⚠️降级版：主队伤停、客队伤停 仅即嗨单源→最高C组(第十六章)｜EV源=市场锚+SOP(p=0.690)｜竞彩赔率=0.96(折算)｜澳门EV=-28.2%"
   ],
   "core": {
    "xh": "—",
@@ -2453,7 +1931,7 @@ var MATCHES=[
    "lam": "3.23/1.26",
    "rh": "—",
    "ra": "—",
-   "bf": "15/25/60"
+   "bf": "19/24/57"
   },
   "injpos": "主缺前锋2、右边锋1、中卫1、后卫1、后腰1；客缺后卫1",
   "injdeg": "",
@@ -2476,7 +1954,7 @@ var MATCHES=[
    "rho": "-0.04",
    "rhoSrc": "全局ρ(该联赛样本不足)",
    "rot": "",
-   "sig2": "防漏 主×1.30/客×1.14; 缺阵影响值 主0.450/客0.042(攻防加权0.7/0.3); 必发资金客60%",
+   "sig2": "防漏 主×1.30/客×1.14; 缺阵影响值 主0.450/客0.042(攻防加权0.7/0.3); 必发资金客57%",
    "hbonus": "0",
    "form": ""
   },
@@ -2484,7 +1962,7 @@ var MATCHES=[
    {
     "n": "即嗨API",
     "u": "https://api-node.jihai8.com/api/zq/information?matchId=3110173",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "中",
     "f": "主队伤停",
     "p": "2"
@@ -2492,7 +1970,7 @@ var MATCHES=[
    {
     "n": "即嗨API",
     "u": "https://api-node.jihai8.com/api/zq/information?matchId=3110173",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "中",
     "f": "客队伤停",
     "p": "2"
@@ -2500,7 +1978,7 @@ var MATCHES=[
    {
     "n": "即嗨API",
     "u": "https://api-node.jihai8.com/api/zq/lineup?matchId=3110173",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "低",
     "f": "主队首发",
     "p": "2"
@@ -2508,7 +1986,7 @@ var MATCHES=[
    {
     "n": "即嗨API",
     "u": "https://api-node.jihai8.com/api/zq/lineup?matchId=3110173",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "低",
     "f": "客队首发",
     "p": "2"
@@ -2516,7 +1994,7 @@ var MATCHES=[
    {
     "n": "Understat",
     "u": "https://understat.com/",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "低",
     "f": "主队场均xG",
     "p": "2"
@@ -2524,7 +2002,7 @@ var MATCHES=[
    {
     "n": "Understat",
     "u": "https://understat.com/",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "低",
     "f": "客队场均xG",
     "p": "2"
@@ -2532,7 +2010,7 @@ var MATCHES=[
    {
     "n": "Transfermarkt",
     "u": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=PSV埃因霍温",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "低",
     "f": "主队总身价",
     "p": "2"
@@ -2540,7 +2018,7 @@ var MATCHES=[
    {
     "n": "Transfermarkt",
     "u": "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=维迪斯",
-    "t": "12-16 12:30",
+    "t": "12-16 18:26",
     "c": "低",
     "f": "客队总身价",
     "p": "2"
@@ -2715,14 +2193,14 @@ function fitOpen(){document.querySelectorAll('.match.open .detail').forEach(func
 function toggleDark(){var h=document.documentElement;var t=h.getAttribute('data-theme')==='dark'?'light':'dark';h.setAttribute('data-theme',t);localStorage.setItem('sop-theme',t);document.getElementById('themeBtn').textContent=t==='dark'?'🌙':'☀️'}
 function toggle(id,head){var e=document.getElementById(id);var card=e.closest('.match');var open=card.classList.contains('open');if(open){e.style.maxHeight='0px';card.classList.remove('open')}else{e.style.maxHeight=e.scrollHeight+'px';card.classList.add('open')}if(head){head.setAttribute('aria-expanded',card.classList.contains('open')?'true':'false')}}
 function copy(id){var e=document.getElementById(id);if(e)copyTextRaw(e.innerText)}
-function copyAll(){var txt='【12/16 全6场 · 阿豪二次修正】\n'+MATCHES.map(copyTextOf).join('\n');copyTextRaw(txt)}
+function copyAll(){var txt='【12/16 全4场 · 阿豪二次修正】\n'+MATCHES.map(copyTextOf).join('\n');copyTextRaw(txt)}
 var toastTimer;
 function showToast(m){var t=document.getElementById('toast');t.textContent=m;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(function(){t.classList.remove('show')},1700)}
 function copyTextRaw(t){if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){showToast('已复制，可直接粘贴')},function(){fb(t)})}else fb(t)}
 function fb(t){var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');showToast('已复制')}catch(e){showToast('复制失败，请手动选择')}ta.remove()}
 function switchTab(v){document.querySelectorAll('.tab').forEach(function(t){t.classList.toggle('on',t.dataset.view===v)});document.querySelectorAll('.view').forEach(function(s){s.classList.toggle('on',s.id==='view-'+v)});window.scrollTo({top:0,behavior:'smooth'})}
 
-var UPDATED_AT=new Date('2026-12-16T12:34:13+08:00');
+var UPDATED_AT=new Date('2026-12-16T18:29:11+08:00');
 function relTime(t){var s=(Date.now()-t.getTime())/1000;if(s<60)return '刚刚更新';var m=Math.floor(s/60);if(m<60)return '更新于 '+m+' 分钟前';var h=Math.floor(m/60);if(h<24)return '更新于 '+h+' 小时前';return '更新于 '+Math.floor(h/24)+' 天前'}
 function tickUpdated(){var el=document.getElementById('updatedAt');if(el)el.textContent=relTime(UPDATED_AT)+' · 12/16 批次'}
 
